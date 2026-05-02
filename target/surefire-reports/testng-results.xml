@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="31" passed="31" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-02T14:37:00 IST" name="API TestSuite" finished-at="2026-05-02T14:37:14 IST" duration-ms="14368">
+    <groups>
+    </groups>
+    <test started-at="2026-05-02T14:37:00 IST" name="Login Tests" finished-at="2026-05-02T14:37:07 IST" duration-ms="6574">
+      <class name="testcases.LoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.LoginTests@1807e3f6]" started-at="2026-05-02T14:37:00 IST" name="setUp" finished-at="2026-05-02T14:37:01 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testsInvalidLogin()[pri:0, instance:testcases.LoginTests@1807e3f6]" started-at="2026-05-02T14:37:01 IST" name="testsInvalidLogin" finished-at="2026-05-02T14:37:06 IST" duration-ms="4535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsInvalidLogin -->
+        <test-method signature="testsValidLogin()[pri:0, instance:testcases.LoginTests@1807e3f6]" started-at="2026-05-02T14:37:06 IST" name="testsValidLogin" finished-at="2026-05-02T14:37:07 IST" duration-ms="914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsValidLogin -->
+      </class> <!-- testcases.LoginTests -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-05-02T14:37:00 IST" name="Schema Tests" finished-at="2026-05-02T14:37:07 IST" duration-ms="7237">
+      <class name="testcases.SchemaTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.SchemaTests@5c7933ad]" started-at="2026-05-02T14:37:00 IST" name="setUp" finished-at="2026-05-02T14:37:01 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testsCartSchema()[pri:0, instance:testcases.SchemaTests@5c7933ad]" started-at="2026-05-02T14:37:01 IST" name="testsCartSchema" finished-at="2026-05-02T14:37:05 IST" duration-ms="4382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsCartSchema -->
+        <test-method signature="testsProductSchema()[pri:0, instance:testcases.SchemaTests@5c7933ad]" started-at="2026-05-02T14:37:05 IST" name="testsProductSchema" finished-at="2026-05-02T14:37:06 IST" duration-ms="859" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsProductSchema -->
+        <test-method signature="testsUserSchema()[pri:0, instance:testcases.SchemaTests@5c7933ad]" started-at="2026-05-02T14:37:06 IST" name="testsUserSchema" finished-at="2026-05-02T14:37:07 IST" duration-ms="868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsUserSchema -->
+      </class> <!-- testcases.SchemaTests -->
+    </test> <!-- Schema Tests -->
+    <test started-at="2026-05-02T14:37:00 IST" name="User Tests" finished-at="2026-05-02T14:37:10 IST" duration-ms="10077">
+      <class name="testcases.UserTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:00 IST" name="setUp" finished-at="2026-05-02T14:37:01 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testsCreateUser()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:01 IST" name="testsCreateUser" finished-at="2026-05-02T14:37:05 IST" duration-ms="3832" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsCreateUser -->
+        <test-method signature="testsDeleteUser()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:05 IST" name="testsDeleteUser" finished-at="2026-05-02T14:37:06 IST" duration-ms="922" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsDeleteUser -->
+        <test-method signature="testsGetAllUsers()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:06 IST" name="testsGetAllUsers" finished-at="2026-05-02T14:37:07 IST" duration-ms="811" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetAllUsers -->
+        <test-method signature="testsGetUserById()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:07 IST" name="testsGetUserById" finished-at="2026-05-02T14:37:08 IST" duration-ms="867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetUserById -->
+        <test-method signature="testsGetUserWithLimit()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:08 IST" name="testsGetUserWithLimit" finished-at="2026-05-02T14:37:09 IST" duration-ms="856" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetUserWithLimit -->
+        <test-method signature="testsGetUserWithSorted()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:09 IST" name="testsGetUserWithSorted" finished-at="2026-05-02T14:37:09 IST" duration-ms="796" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetUserWithSorted -->
+        <test-method signature="testsUpdateUser()[pri:0, instance:testcases.UserTests@43f02ef2]" started-at="2026-05-02T14:37:09 IST" name="testsUpdateUser" finished-at="2026-05-02T14:37:10 IST" duration-ms="693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsUpdateUser -->
+      </class> <!-- testcases.UserTests -->
+    </test> <!-- User Tests -->
+    <test started-at="2026-05-02T14:37:00 IST" name="Product Tests" finished-at="2026-05-02T14:37:12 IST" duration-ms="11845">
+      <class name="testcases.ProductTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:00 IST" name="setUp" finished-at="2026-05-02T14:37:01 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testsCreateProduct()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:01 IST" name="testsCreateProduct" finished-at="2026-05-02T14:37:06 IST" duration-ms="4827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsCreateProduct -->
+        <test-method signature="testsDeleteProduct()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:06 IST" name="testsDeleteProduct" finished-at="2026-05-02T14:37:07 IST" duration-ms="726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsDeleteProduct -->
+        <test-method signature="testsGetAllCategories()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:07 IST" name="testsGetAllCategories" finished-at="2026-05-02T14:37:07 IST" duration-ms="668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetAllCategories -->
+        <test-method signature="testsGetAllProducts()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:07 IST" name="testsGetAllProducts" finished-at="2026-05-02T14:37:08 IST" duration-ms="741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetAllProducts -->
+        <test-method signature="testsGetProductByCategory()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:08 IST" name="testsGetProductByCategory" finished-at="2026-05-02T14:37:09 IST" duration-ms="747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetProductByCategory -->
+        <test-method signature="testsGetProductById()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:09 IST" name="testsGetProductById" finished-at="2026-05-02T14:37:10 IST" duration-ms="727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetProductById -->
+        <test-method signature="testsGetProductWithLimit()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:10 IST" name="testsGetProductWithLimit" finished-at="2026-05-02T14:37:10 IST" duration-ms="708" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetProductWithLimit -->
+        <test-method signature="testsGetProductWithSorted()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:10 IST" name="testsGetProductWithSorted" finished-at="2026-05-02T14:37:11 IST" duration-ms="744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsGetProductWithSorted -->
+        <test-method signature="testsUpdateProduct()[pri:0, instance:testcases.ProductTests@70ed52de]" started-at="2026-05-02T14:37:11 IST" name="testsUpdateProduct" finished-at="2026-05-02T14:37:12 IST" duration-ms="803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testsUpdateProduct -->
+      </class> <!-- testcases.ProductTests -->
+    </test> <!-- Product Tests -->
+    <test started-at="2026-05-02T14:37:00 IST" name="Cart Tests" finished-at="2026-05-02T14:37:14 IST" duration-ms="14368">
+      <class name="testcases.CartTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:00 IST" name="setUp" finished-at="2026-05-02T14:37:01 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateCart()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:01 IST" name="testCreateCart" finished-at="2026-05-02T14:37:06 IST" duration-ms="4912" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateCart -->
+        <test-method signature="testDeleteCart()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:06 IST" name="testDeleteCart" finished-at="2026-05-02T14:37:07 IST" duration-ms="794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteCart -->
+        <test-method signature="testGetAllCarts()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:07 IST" name="testGetAllCarts" finished-at="2026-05-02T14:37:08 IST" duration-ms="860" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllCarts -->
+        <test-method signature="testGetCartById()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:08 IST" name="testGetCartById" finished-at="2026-05-02T14:37:08 IST" duration-ms="813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartById -->
+        <test-method signature="testGetCartsByDateRange()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:08 IST" name="testGetCartsByDateRange" finished-at="2026-05-02T14:37:10 IST" duration-ms="1345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsByDateRange -->
+        <test-method signature="testGetCartsSorted()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:10 IST" name="testGetCartsSorted" finished-at="2026-05-02T14:37:11 IST" duration-ms="1294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsSorted -->
+        <test-method signature="testGetCartsSortedAsc()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:11 IST" name="testGetCartsSortedAsc" finished-at="2026-05-02T14:37:12 IST" duration-ms="863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsSortedAsc -->
+        <test-method signature="testGetCartsWithLimit()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:12 IST" name="testGetCartsWithLimit" finished-at="2026-05-02T14:37:13 IST" duration-ms="761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetCartsWithLimit -->
+        <test-method signature="testGetUserCart()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:13 IST" name="testGetUserCart" finished-at="2026-05-02T14:37:14 IST" duration-ms="817" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserCart -->
+        <test-method signature="testUpdateCart()[pri:0, instance:testcases.CartTests@338fc1d8]" started-at="2026-05-02T14:37:14 IST" name="testUpdateCart" finished-at="2026-05-02T14:37:14 IST" duration-ms="745" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateCart -->
+      </class> <!-- testcases.CartTests -->
+    </test> <!-- Cart Tests -->
+  </suite> <!-- API TestSuite -->
+</testng-results>
